@@ -75,8 +75,6 @@ My areas of practice include arrays, strings, linked lists, hashing, recursion, 
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Tejus6309&theme=github-dark-blue&hide_border=true)](https://github.com/Tejus6309)
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Tejus6309&theme=github-compact&hide_border=true)](https://github.com/Tejus6309)
-
 </div>
 
 ## Currently Focused On
